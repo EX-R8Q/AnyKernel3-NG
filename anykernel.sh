@@ -18,7 +18,7 @@ device.name1=r8q
 device.name2=r8qxx
 device.name3=r8qxxx
 device.name4=
-supported.versions=13 - 17
+supported.versions=17
 supported.patchlevels=
 supported.vendorpatchlevels=
 '; } # end properties
